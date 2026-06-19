@@ -1,0 +1,15 @@
+{
+  "id": "tianjin_south",
+  "name": "天津南站",
+  "province": "天津市",
+  "city": "天津市",
+  "x": 64.2,
+  "y": 30.8,
+  "lines": [
+    "jinghu_hsr",
+    "jingjin_intercity"
+  ],
+  "type": "铁路客运站",
+  "level": "major",
+  "description": "天津南站是天津市的重要铁路客运站，也是铁路爱好者常关注的车站之一。"
+}

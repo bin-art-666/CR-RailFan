@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "train_prefixes",
+      "file": "train_prefixes.json",
+      "order": 0,
+      "enabled": true
+    },
+    {
+      "id": "crh_and_cr",
+      "file": "crh_and_cr.json",
+      "order": 1,
+      "enabled": true
+    },
+    {
+      "id": "railway_photo_safety",
+      "file": "railway_photo_safety.json",
+      "order": 2,
+      "enabled": true
+    }
+  ]
+}

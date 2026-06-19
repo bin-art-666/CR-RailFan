@@ -1,0 +1,14 @@
+{
+  "id": "jinan_west",
+  "name": "济南西站",
+  "province": "山东省",
+  "city": "济南市",
+  "x": 65.5,
+  "y": 39.2,
+  "lines": [
+    "jinghu_hsr"
+  ],
+  "type": "铁路客运站",
+  "level": "normal",
+  "description": "济南西站是济南市的重要铁路客运站，也是铁路爱好者常关注的车站之一。"
+}

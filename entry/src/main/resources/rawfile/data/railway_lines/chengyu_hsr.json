@@ -1,0 +1,28 @@
+{
+  "id": "chengyu_hsr",
+  "name": "成渝高速铁路",
+  "type": "高速铁路",
+  "startStationId": "chengdu_east",
+  "endStationId": "chongqing_north",
+  "speed": 350,
+  "length": 308,
+  "provinces": [
+    "四川省",
+    "重庆市"
+  ],
+  "stationIds": [
+    "chengdu_east",
+    "chongqing_north"
+  ],
+  "points": [
+    {
+      "x": 40,
+      "y": 56
+    },
+    {
+      "x": 44,
+      "y": 59
+    }
+  ],
+  "description": "成渝高速铁路连接成都东站与重庆北站，是中国铁路网络的重要组成部分。"
+}

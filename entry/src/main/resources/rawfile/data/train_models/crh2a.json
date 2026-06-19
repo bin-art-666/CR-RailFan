@@ -1,0 +1,12 @@
+{
+  "id": "crh2a",
+  "name": "CRH2A",
+  "category": "和谐号动车组",
+  "maxSpeed": 250,
+  "manufacturer": "中车青岛四方",
+  "description": "CRH2A是中国铁路具有代表性的和谐号动车组型号。",
+  "tags": [
+    "和谐号动车组",
+    "250km/h"
+  ]
+}

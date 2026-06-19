@@ -1,0 +1,14 @@
+{
+  "id": "nanchang_west",
+  "name": "南昌西站",
+  "province": "江西省",
+  "city": "南昌市",
+  "x": 63.2,
+  "y": 61,
+  "lines": [
+    "hukun_hsr"
+  ],
+  "type": "铁路客运站",
+  "level": "normal",
+  "description": "南昌西站是南昌市的重要铁路客运站，也是铁路爱好者常关注的车站之一。"
+}

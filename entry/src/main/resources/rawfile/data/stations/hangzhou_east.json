@@ -1,0 +1,14 @@
+{
+  "id": "hangzhou_east",
+  "name": "杭州东站",
+  "province": "浙江省",
+  "city": "杭州市",
+  "x": 70.6,
+  "y": 57,
+  "lines": [
+    "hukun_hsr"
+  ],
+  "type": "铁路客运站",
+  "level": "normal",
+  "description": "杭州东站是杭州市的重要铁路客运站，也是铁路爱好者常关注的车站之一。"
+}

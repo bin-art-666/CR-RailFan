@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "jinghu_hsr",
+      "file": "jinghu_hsr.json",
+      "order": 0,
+      "enabled": true
+    },
+    {
+      "id": "jingguang_hsr",
+      "file": "jingguang_hsr.json",
+      "order": 1,
+      "enabled": true
+    },
+    {
+      "id": "hukun_hsr",
+      "file": "hukun_hsr.json",
+      "order": 2,
+      "enabled": true
+    },
+    {
+      "id": "xulan_hsr",
+      "file": "xulan_hsr.json",
+      "order": 3,
+      "enabled": true
+    },
+    {
+      "id": "chengyu_hsr",
+      "file": "chengyu_hsr.json",
+      "order": 4,
+      "enabled": true
+    },
+    {
+      "id": "huning_intercity",
+      "file": "huning_intercity.json",
+      "order": 5,
+      "enabled": true
+    },
+    {
+      "id": "jingjin_intercity",
+      "file": "jingjin_intercity.json",
+      "order": 6,
+      "enabled": true
+    },
+    {
+      "id": "guangshengang_hsr",
+      "file": "guangshengang_hsr.json",
+      "order": 7,
+      "enabled": true
+    }
+  ]
+}

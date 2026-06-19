@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "cr400af",
+      "file": "cr400af.json",
+      "order": 0,
+      "enabled": true
+    },
+    {
+      "id": "cr400bf",
+      "file": "cr400bf.json",
+      "order": 1,
+      "enabled": true
+    },
+    {
+      "id": "crh380a",
+      "file": "crh380a.json",
+      "order": 2,
+      "enabled": true
+    },
+    {
+      "id": "crh380b",
+      "file": "crh380b.json",
+      "order": 3,
+      "enabled": true
+    },
+    {
+      "id": "crh2a",
+      "file": "crh2a.json",
+      "order": 4,
+      "enabled": true
+    },
+    {
+      "id": "crh5a",
+      "file": "crh5a.json",
+      "order": 5,
+      "enabled": true
+    },
+    {
+      "id": "crh6a",
+      "file": "crh6a.json",
+      "order": 6,
+      "enabled": true
+    },
+    {
+      "id": "hxd1",
+      "file": "hxd1.json",
+      "order": 7,
+      "enabled": true
+    },
+    {
+      "id": "hxd3",
+      "file": "hxd3.json",
+      "order": 8,
+      "enabled": true
+    },
+    {
+      "id": "df11g",
+      "file": "df11g.json",
+      "order": 9,
+      "enabled": true
+    }
+  ]
+}

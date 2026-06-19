@@ -1,0 +1,12 @@
+{
+  "id": "guiyang_north",
+  "name": "贵阳北站",
+  "province": "贵州省",
+  "city": "贵阳市",
+  "x": 47.7,
+  "y": 68.5,
+  "lines": ["hukun_hsr"],
+  "type": "铁路客运站",
+  "level": "major",
+  "description": "贵阳北站是西南地区重要的高速铁路客运枢纽之一。"
+}

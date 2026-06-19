@@ -1,0 +1,33 @@
+{
+  "id": "huning_intercity",
+  "name": "沪宁城际铁路",
+  "type": "城际铁路",
+  "startStationId": "nanjing_south",
+  "endStationId": "shanghai",
+  "speed": 350,
+  "length": 301,
+  "provinces": [
+    "江苏省",
+    "上海市"
+  ],
+  "stationIds": [
+    "nanjing_south",
+    "shanghai",
+    "shanghai_hongqiao"
+  ],
+  "points": [
+    {
+      "x": 68.2,
+      "y": 50.4
+    },
+    {
+      "x": 72.8,
+      "y": 54
+    },
+    {
+      "x": 72.1,
+      "y": 54.8
+    }
+  ],
+  "description": "沪宁城际铁路连接南京南站与上海站，是中国铁路网络的重要组成部分。"
+}

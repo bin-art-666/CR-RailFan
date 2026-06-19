@@ -1,0 +1,15 @@
+{
+  "id": "nanjing_south",
+  "name": "南京南站",
+  "province": "江苏省",
+  "city": "南京市",
+  "x": 68.2,
+  "y": 50.4,
+  "lines": [
+    "jinghu_hsr",
+    "huning_intercity"
+  ],
+  "type": "铁路客运站",
+  "level": "major",
+  "description": "南京南站是南京市的重要铁路客运站，也是铁路爱好者常关注的车站之一。"
+}

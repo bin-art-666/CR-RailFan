@@ -1,0 +1,14 @@
+{
+  "id": "xian_north",
+  "name": "西安北站",
+  "province": "陕西省",
+  "city": "西安市",
+  "x": 47,
+  "y": 45.9,
+  "lines": [
+    "xulan_hsr"
+  ],
+  "type": "铁路客运站",
+  "level": "normal",
+  "description": "西安北站是西安市的重要铁路客运站，也是铁路爱好者常关注的车站之一。"
+}

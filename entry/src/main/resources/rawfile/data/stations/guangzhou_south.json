@@ -1,0 +1,15 @@
+{
+  "id": "guangzhou_south",
+  "name": "广州南站",
+  "province": "广东省",
+  "city": "广州市",
+  "x": 58.2,
+  "y": 77,
+  "lines": [
+    "jingguang_hsr",
+    "guangshengang_hsr"
+  ],
+  "type": "铁路客运站",
+  "level": "major",
+  "description": "广州南站是广州市的重要铁路客运站，也是铁路爱好者常关注的车站之一。"
+}

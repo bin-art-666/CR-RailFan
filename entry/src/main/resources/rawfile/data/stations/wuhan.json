@@ -1,0 +1,14 @@
+{
+  "id": "wuhan",
+  "name": "武汉站",
+  "province": "湖北省",
+  "city": "武汉市",
+  "x": 58.5,
+  "y": 54.1,
+  "lines": [
+    "jingguang_hsr"
+  ],
+  "type": "铁路客运站",
+  "level": "normal",
+  "description": "武汉站是武汉市的重要铁路客运站，也是铁路爱好者常关注的车站之一。"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "xuzhou_east",
+  "name": "徐州东站",
+  "province": "江苏省",
+  "city": "徐州市",
+  "x": 64.4,
+  "y": 43.8,
+  "lines": ["jinghu_hsr", "xulan_hsr"],
+  "type": "铁路客运站",
+  "level": "major",
+  "description": "徐州东站是京沪高速铁路与徐兰高速铁路的重要交汇站。"
+}

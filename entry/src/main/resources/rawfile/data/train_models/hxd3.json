@@ -1,0 +1,12 @@
+{
+  "id": "hxd3",
+  "name": "HXD3",
+  "category": "电力机车",
+  "maxSpeed": 120,
+  "manufacturer": "中车大连机车车辆",
+  "description": "HXD3是中国铁路具有代表性的电力机车型号。",
+  "tags": [
+    "电力机车",
+    "120km/h"
+  ]
+}

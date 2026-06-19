@@ -1,0 +1,15 @@
+{
+  "id": "changsha_south",
+  "name": "长沙南站",
+  "province": "湖南省",
+  "city": "长沙市",
+  "x": 57.7,
+  "y": 64,
+  "lines": [
+    "jingguang_hsr",
+    "hukun_hsr"
+  ],
+  "type": "铁路客运站",
+  "level": "major",
+  "description": "长沙南站是长沙市的重要铁路客运站，也是铁路爱好者常关注的车站之一。"
+}

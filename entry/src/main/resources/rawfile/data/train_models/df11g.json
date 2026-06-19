@@ -1,0 +1,12 @@
+{
+  "id": "df11g",
+  "name": "DF11G",
+  "category": "内燃机车",
+  "maxSpeed": 160,
+  "manufacturer": "中车戚墅堰机车",
+  "description": "DF11G是中国铁路具有代表性的内燃机车型号。",
+  "tags": [
+    "内燃机车",
+    "160km/h"
+  ]
+}

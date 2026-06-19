@@ -1,0 +1,28 @@
+{
+  "id": "jingjin_intercity",
+  "name": "京津城际铁路",
+  "type": "城际铁路",
+  "startStationId": "beijing_south",
+  "endStationId": "tianjin_south",
+  "speed": 350,
+  "length": 120,
+  "provinces": [
+    "北京市",
+    "天津市"
+  ],
+  "stationIds": [
+    "beijing_south",
+    "tianjin_south"
+  ],
+  "points": [
+    {
+      "x": 62.5,
+      "y": 28.4
+    },
+    {
+      "x": 64.2,
+      "y": 30.8
+    }
+  ],
+  "description": "京津城际铁路连接北京南站与天津南站，是中国铁路网络的重要组成部分。"
+}

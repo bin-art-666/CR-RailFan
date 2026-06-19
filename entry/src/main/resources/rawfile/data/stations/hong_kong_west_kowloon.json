@@ -1,0 +1,12 @@
+{
+  "id": "hong_kong_west_kowloon",
+  "name": "香港西九龙站",
+  "province": "香港特别行政区",
+  "city": "香港",
+  "x": 60.8,
+  "y": 81.6,
+  "lines": ["guangshengang_hsr"],
+  "type": "铁路客运站",
+  "level": "major",
+  "description": "香港西九龙站是广深港高速铁路香港段的终点站。"
+}

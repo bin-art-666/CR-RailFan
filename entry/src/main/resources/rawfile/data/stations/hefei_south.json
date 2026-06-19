@@ -1,0 +1,14 @@
+{
+  "id": "hefei_south",
+  "name": "合肥南站",
+  "province": "安徽省",
+  "city": "合肥市",
+  "x": 64.4,
+  "y": 51.5,
+  "lines": [
+    "jinghu_hsr"
+  ],
+  "type": "铁路客运站",
+  "level": "normal",
+  "description": "合肥南站是合肥市的重要铁路客运站，也是铁路爱好者常关注的车站之一。"
+}

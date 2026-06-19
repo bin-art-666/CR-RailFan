@@ -1,0 +1,12 @@
+{
+  "id": "kunming_south",
+  "name": "昆明南站",
+  "province": "云南省",
+  "city": "昆明市",
+  "x": 39.6,
+  "y": 73.2,
+  "lines": ["hukun_hsr"],
+  "type": "铁路客运站",
+  "level": "major",
+  "description": "昆明南站是沪昆高速铁路西端的重要铁路客运枢纽。"
+}

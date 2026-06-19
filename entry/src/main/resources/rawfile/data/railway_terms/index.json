@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "emu",
+      "file": "emu.json",
+      "order": 0,
+      "enabled": true
+    },
+    {
+      "id": "catenary",
+      "file": "catenary.json",
+      "order": 1,
+      "enabled": true
+    },
+    {
+      "id": "track",
+      "file": "track.json",
+      "order": 2,
+      "enabled": true
+    },
+    {
+      "id": "platform",
+      "file": "platform.json",
+      "order": 3,
+      "enabled": true
+    },
+    {
+      "id": "turnout",
+      "file": "turnout.json",
+      "order": 4,
+      "enabled": true
+    },
+    {
+      "id": "block",
+      "file": "block.json",
+      "order": 5,
+      "enabled": true
+    },
+    {
+      "id": "signal",
+      "file": "signal.json",
+      "order": 6,
+      "enabled": true
+    },
+    {
+      "id": "pantograph",
+      "file": "pantograph.json",
+      "order": 7,
+      "enabled": true
+    },
+    {
+      "id": "bogie",
+      "file": "bogie.json",
+      "order": 8,
+      "enabled": true
+    },
+    {
+      "id": "coupler",
+      "file": "coupler.json",
+      "order": 9,
+      "enabled": true
+    },
+    {
+      "id": "multiple_unit",
+      "file": "multiple_unit.json",
+      "order": 10,
+      "enabled": true
+    },
+    {
+      "id": "deadhead",
+      "file": "deadhead.json",
+      "order": 11,
+      "enabled": true
+    },
+    {
+      "id": "depot",
+      "file": "depot.json",
+      "order": 12,
+      "enabled": true
+    },
+    {
+      "id": "yard",
+      "file": "yard.json",
+      "order": 13,
+      "enabled": true
+    },
+    {
+      "id": "headway",
+      "file": "headway.json",
+      "order": 14,
+      "enabled": true
+    },
+    {
+      "id": "cab_signal",
+      "file": "cab_signal.json",
+      "order": 15,
+      "enabled": true
+    },
+    {
+      "id": "atp",
+      "file": "atp.json",
+      "order": 16,
+      "enabled": true
+    },
+    {
+      "id": "ballast",
+      "file": "ballast.json",
+      "order": 17,
+      "enabled": true
+    },
+    {
+      "id": "sleeper",
+      "file": "sleeper.json",
+      "order": 18,
+      "enabled": true
+    },
+    {
+      "id": "dynamic_train",
+      "file": "dynamic_train.json",
+      "order": 19,
+      "enabled": true
+    }
+  ]
+}

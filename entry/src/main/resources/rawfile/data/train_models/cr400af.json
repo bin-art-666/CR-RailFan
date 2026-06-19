@@ -1,0 +1,12 @@
+{
+  "id": "cr400af",
+  "name": "CR400AF",
+  "category": "复兴号动车组",
+  "maxSpeed": 350,
+  "manufacturer": "中车青岛四方",
+  "description": "CR400AF是中国铁路具有代表性的复兴号动车组型号。",
+  "tags": [
+    "复兴号动车组",
+    "350km/h"
+  ]
+}

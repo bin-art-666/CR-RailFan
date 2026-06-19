@@ -1,0 +1,12 @@
+{
+  "id": "hxd1",
+  "name": "HXD1",
+  "category": "电力机车",
+  "maxSpeed": 120,
+  "manufacturer": "中车株洲电力机车",
+  "description": "HXD1是中国铁路具有代表性的电力机车型号。",
+  "tags": [
+    "电力机车",
+    "120km/h"
+  ]
+}

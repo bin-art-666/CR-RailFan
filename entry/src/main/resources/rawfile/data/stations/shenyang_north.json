@@ -1,0 +1,12 @@
+{
+  "id": "shenyang_north",
+  "name": "沈阳北站",
+  "province": "辽宁省",
+  "city": "沈阳市",
+  "x": 71.5,
+  "y": 22.5,
+  "lines": [],
+  "type": "铁路客运站",
+  "level": "normal",
+  "description": "沈阳北站是沈阳市的重要铁路客运站，也是铁路爱好者常关注的车站之一。"
+}

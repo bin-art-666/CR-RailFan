@@ -1,0 +1,14 @@
+{
+  "id": "beijing_west",
+  "name": "北京西站",
+  "province": "北京市",
+  "city": "北京市",
+  "x": 61.4,
+  "y": 28.1,
+  "lines": [
+    "jingguang_hsr"
+  ],
+  "type": "铁路客运站",
+  "level": "normal",
+  "description": "北京西站是北京市的重要铁路客运站，也是铁路爱好者常关注的车站之一。"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "chengdu_east",
+  "name": "成都东站",
+  "province": "四川省",
+  "city": "成都市",
+  "x": 40,
+  "y": 56,
+  "lines": [
+    "chengyu_hsr"
+  ],
+  "type": "铁路客运站",
+  "level": "normal",
+  "description": "成都东站是成都市的重要铁路客运站，也是铁路爱好者常关注的车站之一。"
+}

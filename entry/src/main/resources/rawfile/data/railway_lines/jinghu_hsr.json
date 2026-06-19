@@ -1,0 +1,52 @@
+{
+  "id": "jinghu_hsr",
+  "name": "京沪高速铁路",
+  "type": "高速铁路",
+  "startStationId": "beijing_south",
+  "endStationId": "shanghai_hongqiao",
+  "speed": 350,
+  "length": 1318,
+  "provinces": [
+    "北京市",
+    "天津市",
+    "山东省",
+    "安徽省",
+    "江苏省",
+    "上海市"
+  ],
+  "stationIds": [
+    "beijing_south",
+    "tianjin_south",
+    "jinan_west",
+    "hefei_south",
+    "nanjing_south",
+    "shanghai_hongqiao"
+  ],
+  "points": [
+    {
+      "x": 62.5,
+      "y": 28.4
+    },
+    {
+      "x": 64.2,
+      "y": 30.8
+    },
+    {
+      "x": 65.5,
+      "y": 39.2
+    },
+    {
+      "x": 64.4,
+      "y": 51.5
+    },
+    {
+      "x": 68.2,
+      "y": 50.4
+    },
+    {
+      "x": 72.1,
+      "y": 54.8
+    }
+  ],
+  "description": "京沪高速铁路连接北京南站与上海虹桥站，是中国铁路网络的重要组成部分。"
+}

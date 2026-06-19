@@ -1,0 +1,23 @@
+{
+  "id": "hukun_hsr",
+  "name": "沪昆高速铁路",
+  "type": "高速铁路",
+  "startStationId": "shanghai_hongqiao",
+  "endStationId": "kunming_south",
+  "speed": 350,
+  "length": 2252,
+  "provinces": ["上海市", "浙江省", "江西省", "湖南省", "贵州省", "云南省"],
+  "stationIds": [
+    "shanghai_hongqiao", "hangzhou_east", "nanchang_west",
+    "changsha_south", "guiyang_north", "kunming_south"
+  ],
+  "points": [
+    { "x": 72.1, "y": 54.8 },
+    { "x": 70.6, "y": 57.0 },
+    { "x": 63.2, "y": 61.0 },
+    { "x": 57.7, "y": 64.0 },
+    { "x": 47.7, "y": 68.5 },
+    { "x": 39.6, "y": 73.2 }
+  ],
+  "description": "沪昆高速铁路东起上海虹桥站、西至昆明南站。页面仅列出部分主要车站，线路长度与速度为资料属性，不代表具体车次全程运行速度。"
+}

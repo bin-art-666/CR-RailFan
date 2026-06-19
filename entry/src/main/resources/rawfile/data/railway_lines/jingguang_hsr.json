@@ -1,0 +1,46 @@
+{
+  "id": "jingguang_hsr",
+  "name": "京广高速铁路",
+  "type": "高速铁路",
+  "startStationId": "beijing_west",
+  "endStationId": "guangzhou_south",
+  "speed": 350,
+  "length": 2298,
+  "provinces": [
+    "北京市",
+    "河南省",
+    "湖北省",
+    "湖南省",
+    "广东省"
+  ],
+  "stationIds": [
+    "beijing_west",
+    "zhengzhou_east",
+    "wuhan",
+    "changsha_south",
+    "guangzhou_south"
+  ],
+  "points": [
+    {
+      "x": 61.4,
+      "y": 28.1
+    },
+    {
+      "x": 56.2,
+      "y": 43.6
+    },
+    {
+      "x": 58.5,
+      "y": 54.1
+    },
+    {
+      "x": 57.7,
+      "y": 64
+    },
+    {
+      "x": 58.2,
+      "y": 77
+    }
+  ],
+  "description": "京广高速铁路连接北京西站与广州南站，是中国铁路网络的重要组成部分。"
+}

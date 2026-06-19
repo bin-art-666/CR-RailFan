@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "beijing_south",
+      "file": "beijing_south.json",
+      "order": 0,
+      "enabled": true
+    },
+    {
+      "id": "beijing_west",
+      "file": "beijing_west.json",
+      "order": 1,
+      "enabled": true
+    },
+    {
+      "id": "tianjin_south",
+      "file": "tianjin_south.json",
+      "order": 2,
+      "enabled": true
+    },
+    {
+      "id": "jinan_west",
+      "file": "jinan_west.json",
+      "order": 3,
+      "enabled": true
+    },
+    {
+      "id": "nanjing_south",
+      "file": "nanjing_south.json",
+      "order": 4,
+      "enabled": true
+    },
+    {
+      "id": "shanghai_hongqiao",
+      "file": "shanghai_hongqiao.json",
+      "order": 5,
+      "enabled": true
+    },
+    {
+      "id": "shanghai",
+      "file": "shanghai.json",
+      "order": 6,
+      "enabled": true
+    },
+    {
+      "id": "hangzhou_east",
+      "file": "hangzhou_east.json",
+      "order": 7,
+      "enabled": true
+    },
+    {
+      "id": "nanchang_west",
+      "file": "nanchang_west.json",
+      "order": 8,
+      "enabled": true
+    },
+    {
+      "id": "changsha_south",
+      "file": "changsha_south.json",
+      "order": 9,
+      "enabled": true
+    },
+    {
+      "id": "wuhan",
+      "file": "wuhan.json",
+      "order": 10,
+      "enabled": true
+    },
+    {
+      "id": "zhengzhou_east",
+      "file": "zhengzhou_east.json",
+      "order": 11,
+      "enabled": true
+    },
+    {
+      "id": "xian_north",
+      "file": "xian_north.json",
+      "order": 12,
+      "enabled": true
+    },
+    {
+      "id": "chengdu_east",
+      "file": "chengdu_east.json",
+      "order": 13,
+      "enabled": true
+    },
+    {
+      "id": "chongqing_north",
+      "file": "chongqing_north.json",
+      "order": 14,
+      "enabled": true
+    },
+    {
+      "id": "guangzhou_south",
+      "file": "guangzhou_south.json",
+      "order": 15,
+      "enabled": true
+    },
+    {
+      "id": "shenzhen_north",
+      "file": "shenzhen_north.json",
+      "order": 16,
+      "enabled": true
+    },
+    {
+      "id": "hefei_south",
+      "file": "hefei_south.json",
+      "order": 17,
+      "enabled": true
+    },
+    {
+      "id": "shenyang_north",
+      "file": "shenyang_north.json",
+      "order": 18,
+      "enabled": true
+    },
+    {
+      "id": "harbin_west",
+      "file": "harbin_west.json",
+      "order": 19,
+      "enabled": true
+    },
+    {
+      "id": "xuzhou_east",
+      "file": "xuzhou_east.json",
+      "order": 20,
+      "enabled": true
+    },
+    {
+      "id": "lanzhou_west",
+      "file": "lanzhou_west.json",
+      "order": 21,
+      "enabled": true
+    },
+    {
+      "id": "guiyang_north",
+      "file": "guiyang_north.json",
+      "order": 22,
+      "enabled": true
+    },
+    {
+      "id": "kunming_south",
+      "file": "kunming_south.json",
+      "order": 23,
+      "enabled": true
+    },
+    {
+      "id": "hong_kong_west_kowloon",
+      "file": "hong_kong_west_kowloon.json",
+      "order": 24,
+      "enabled": true
+    }
+  ]
+}

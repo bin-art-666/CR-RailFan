@@ -1,0 +1,17 @@
+{
+  "id": "guangshengang_hsr",
+  "name": "广深港高速铁路",
+  "type": "高速铁路",
+  "startStationId": "guangzhou_south",
+  "endStationId": "hong_kong_west_kowloon",
+  "speed": 350,
+  "length": 142,
+  "provinces": ["广东省", "香港特别行政区"],
+  "stationIds": ["guangzhou_south", "shenzhen_north", "hong_kong_west_kowloon"],
+  "points": [
+    { "x": 58.2, "y": 77.0 },
+    { "x": 60.4, "y": 80.3 },
+    { "x": 60.8, "y": 81.6 }
+  ],
+  "description": "广深港高速铁路连接广州南站、深圳北站与香港西九龙站。页面仅展示主要节点，跨境列车开行信息应以铁路官方渠道为准。"
+}

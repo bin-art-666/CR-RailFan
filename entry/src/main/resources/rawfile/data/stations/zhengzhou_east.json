@@ -1,0 +1,15 @@
+{
+  "id": "zhengzhou_east",
+  "name": "郑州东站",
+  "province": "河南省",
+  "city": "郑州市",
+  "x": 56.2,
+  "y": 43.6,
+  "lines": [
+    "jingguang_hsr",
+    "xulan_hsr"
+  ],
+  "type": "铁路客运站",
+  "level": "major",
+  "description": "郑州东站是郑州市的重要铁路客运站，也是铁路爱好者常关注的车站之一。"
+}

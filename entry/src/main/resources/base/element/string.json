@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "面向铁路爱好者的资料、记录与足迹应用"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "铁影轨迹主程序"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "铁影轨迹"
+    }
+  ]
+}

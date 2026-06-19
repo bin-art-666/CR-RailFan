@@ -1,0 +1,12 @@
+{
+  "id": "crh5a",
+  "name": "CRH5A",
+  "category": "和谐号动车组",
+  "maxSpeed": 250,
+  "manufacturer": "中车长春轨道客车",
+  "description": "CRH5A是中国铁路具有代表性的和谐号动车组型号。",
+  "tags": [
+    "和谐号动车组",
+    "250km/h"
+  ]
+}

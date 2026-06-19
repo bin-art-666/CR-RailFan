@@ -1,0 +1,12 @@
+{
+  "id": "crh6a",
+  "name": "CRH6A",
+  "category": "城际动车组",
+  "maxSpeed": 200,
+  "manufacturer": "中车青岛四方",
+  "description": "CRH6A是中国铁路具有代表性的城际动车组型号。",
+  "tags": [
+    "城际动车组",
+    "200km/h"
+  ]
+}

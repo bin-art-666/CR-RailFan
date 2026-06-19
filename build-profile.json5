@@ -1,0 +1,56 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "C:\\Users\\wuwei\\.ohos\\config\\default_CRRailFan_-3NGpOKba8L4kIgXmMjwd9zc6_9r-Efv-LQ62iBnG_w=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001BC0CDCF4A6AC09D9A8CD23C91898CC24B3BF0BA252B56A80D0D95DBB2F99EB0B3004DE8A4A4E7EB",
+          "profile": "C:\\Users\\wuwei\\.ohos\\config\\default_CRRailFan_-3NGpOKba8L4kIgXmMjwd9zc6_9r-Efv-LQ62iBnG_w=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:\\Users\\wuwei\\.ohos\\config\\default_CRRailFan_-3NGpOKba8L4kIgXmMjwd9zc6_9r-Efv-LQ62iBnG_w=.p12",
+          "storePassword": "0000001B01B3EA6A29D893BEECBE2E15D468E36FAA3A03CFE2D243988B2BBADA159EED84B5ADCB1BFFA821"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "26.0.0",
+        "compatibleSdkVersion": "6.1.0(23)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

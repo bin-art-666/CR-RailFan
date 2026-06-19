@@ -1,0 +1,14 @@
+{
+  "id": "shanghai",
+  "name": "上海站",
+  "province": "上海市",
+  "city": "上海市",
+  "x": 72.8,
+  "y": 54,
+  "lines": [
+    "huning_intercity"
+  ],
+  "type": "铁路客运站",
+  "level": "normal",
+  "description": "上海站是上海市的重要铁路客运站，也是铁路爱好者常关注的车站之一。"
+}

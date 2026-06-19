@@ -1,0 +1,12 @@
+{
+  "id": "cr400bf",
+  "name": "CR400BF",
+  "category": "复兴号动车组",
+  "maxSpeed": 350,
+  "manufacturer": "中车长春轨道客车",
+  "description": "CR400BF是中国铁路具有代表性的复兴号动车组型号。",
+  "tags": [
+    "复兴号动车组",
+    "350km/h"
+  ]
+}

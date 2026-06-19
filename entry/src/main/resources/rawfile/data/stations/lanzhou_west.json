@@ -1,0 +1,12 @@
+{
+  "id": "lanzhou_west",
+  "name": "兰州西站",
+  "province": "甘肃省",
+  "city": "兰州市",
+  "x": 35.5,
+  "y": 42.8,
+  "lines": ["xulan_hsr"],
+  "type": "铁路客运站",
+  "level": "major",
+  "description": "兰州西站是徐兰高速铁路西端的重要铁路客运枢纽。"
+}

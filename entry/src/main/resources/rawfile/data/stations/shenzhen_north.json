@@ -1,0 +1,14 @@
+{
+  "id": "shenzhen_north",
+  "name": "深圳北站",
+  "province": "广东省",
+  "city": "深圳市",
+  "x": 60.4,
+  "y": 80.3,
+  "lines": [
+    "guangshengang_hsr"
+  ],
+  "type": "铁路客运站",
+  "level": "normal",
+  "description": "深圳北站是深圳市的重要铁路客运站，也是铁路爱好者常关注的车站之一。"
+}

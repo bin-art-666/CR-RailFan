@@ -1,0 +1,16 @@
+{
+  "id": "shanghai_hongqiao",
+  "name": "上海虹桥站",
+  "province": "上海市",
+  "city": "上海市",
+  "x": 72.1,
+  "y": 54.8,
+  "lines": [
+    "jinghu_hsr",
+    "hukun_hsr",
+    "huning_intercity"
+  ],
+  "type": "铁路客运站",
+  "level": "major",
+  "description": "上海虹桥站是上海市的重要铁路客运站，也是铁路爱好者常关注的车站之一。"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "chongqing_north",
+  "name": "重庆北站",
+  "province": "重庆市",
+  "city": "重庆市",
+  "x": 44,
+  "y": 59,
+  "lines": [
+    "chengyu_hsr"
+  ],
+  "type": "铁路客运站",
+  "level": "normal",
+  "description": "重庆北站是重庆市的重要铁路客运站，也是铁路爱好者常关注的车站之一。"
+}
